@@ -2,6 +2,10 @@
 
 A simple macOS bash script to quickly drain a MacBook battery to 0% for calibration purposes.
 
+```bash
+/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/fafeichter/AppleJuiceSqueezer/HEAD/run.sh)"
+```
+
 ---
 
 ## How to Use
