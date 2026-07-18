@@ -5,6 +5,7 @@ A simple macOS bash script to quickly drain a MacBook battery to 0% for calibrat
 ```bash
 /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/fafeichter/AppleJuiceSqueezer/HEAD/run.sh)"
 ```
+⚠️ **Disable the screen saver** and set the **display brightness to its maximum level!**
 
 ---
 
