@@ -17,3 +17,5 @@ Follow these steps based on [iFixit's Battery Calibration Guide](https://www.ifi
 2. Disconnect the charger and run the script. Let it run until the MacBook **shuts off**.
 3. Leave the MacBook unplugged and powered off for **at least five hours**.
 4. Plug the charger back in and charge your MacBook **uninterrupted to 100%**.
+
+![aa3c6860-3b70-41ca-9d17-0ca3f2a8f71c.jpeg](ifixit_battery_calibration.jpeg)
